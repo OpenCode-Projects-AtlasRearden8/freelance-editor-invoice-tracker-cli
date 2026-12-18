@@ -1,0 +1,6 @@
+Problem: Freelance editors juggling multiple manuscripts across clients must track projects, word counts, payment tiers, and invoice status in messy spreadsheets that break easily, have no audit trail, and require manual calculations. Example: An editor handling 12 manuscripts for 5 clients lost a $2,400 invoice because the spreadsheet row was accidentally deleted and there was no aging report.
+Who: Freelance editors and writers managing 5+ active manuscripts across different clients, who need to track deadlines, word counts, rates, and payment status without enterprise software.
+Today: They cope with broken Excel files, scattered Google Sheets, and mental tracking, which leads to missed deadlines, unpaid invoices, and hours spent reorganizing data instead of editing.
+Alternatives: 1) General project management tools (Notion, Asana) - lack specialized manuscript tracking, word count automation, and rate tier calculations; 2) Bookkeeping software (QuickBooks) - too expensive/complex, focuses on accounting not creative workflow.
+Why this wins: Purpose-built for editorial workflow - tracks manuscripts from submission to payment, auto-ages invoices, generates client summaries, configurable AI follow-ups, all in a lightweight CLI with no subscription.
+VERDICT: BUILD

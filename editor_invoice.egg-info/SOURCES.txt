@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+editor_invoice/__init__.py
+editor_invoice/ai.py
+editor_invoice/cli.py
+editor_invoice/config.py
+editor_invoice/models.py
+editor_invoice/reports.py
+editor_invoice/storage.py
+editor_invoice.egg-info/PKG-INFO
+editor_invoice.egg-info/SOURCES.txt
+editor_invoice.egg-info/dependency_links.txt
+editor_invoice.egg-info/entry_points.txt
+editor_invoice.egg-info/requires.txt
+editor_invoice.egg-info/top_level.txt
+tests/test_editor_invoice.py

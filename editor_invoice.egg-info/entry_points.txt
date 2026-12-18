@@ -1,0 +1,2 @@
+[console_scripts]
+editor-invoice = editor_invoice.cli:main
